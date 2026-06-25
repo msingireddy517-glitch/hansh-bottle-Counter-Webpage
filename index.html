@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Water Bottle Counter</title>
+	
+	
+	<style>
+	   body {
+	      font-family: Arial;
+		  text-align: center;
+		  background-color: lightblue;
+		  padding-top: 50px;
+		}
+		
+		
+		.box {
+		    background-color: white;
+			width: 300px;
+			margin: auto;
+			padding: 20px;
+			border-radius: 10px
+			box-shadow: 2px 2px 10px gray;
+		}
+		
+		
+		h1 {
+		    color: darkblue;
+		}
+		
+		#count {
+		   font-size: 40px;
+		   color: green;
+		   margin: 20px;
+		}
+		
+		button {
+		    background-color: orange;
+			color: white;
+			border: none;
+			padding: 12px 20px;
+			font-size:18px;
+			border-radius: 5px;
+			curser: pointer;
+		}
+		
+		button:hover {
+		    background-color: darkorange;
+		}
+    </style>
+</head>
+
+<body>
+
+   <div class="box">
+        <h1>Recyle Bottle Counter</h1>
+		
+		<p>Count the bottles collectedin school.</p>
+		
+		<div id="count">0</div>
+		
+		<button onclick="addBottles()">
+		    Add Bottle
+		</button>
+    </div>
+	
+	
+	<script>
+	    let bottles = 0;
+		
+		
+		function addBottles() {
+		   bottles = bottles + 1;
+		   
+		   
+		   document.getElementById("count").innerHTML = bottles;
+		   
+		   alert("one bottle added");
+		}
+    </script>
+</body>
+</html>	
